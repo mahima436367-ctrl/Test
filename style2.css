@@ -1,0 +1,29 @@
+body{
+    background-color:rgb(109, 107, 105);
+}
+h1{
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: large;
+}
+form{
+    margin-left: 10px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+}
+button {
+  display: block;
+  margin: 0 auto; /* Auto left and right margins center it */
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 20px;
+}
